@@ -1,0 +1,44 @@
+[
+    {
+        "id": "faircast",
+        "title": "FairCast – Online Voting System",
+        "status": "completed",
+        "description": "Engineered a secure Android voting application with face authentication achieving 95% accuracy improvement. Implemented real-time voting using Firestore with 40% efficiency gain through Fragments and Bottom Navigation architecture.",
+        "purpose": "Developed a secure, scalable voting platform with modern face authentication mechanisms, real-time database synchronization, and modular Android architecture for enhanced user experience.",
+        "learningOutcome": "Mastered Kotlin development with Firebase integration, implemented advanced face authentication APIs, optimized Firestore real-time database performance, and designed modular Android architecture using Fragments and RecyclerView.",
+        "tags": [
+            "Kotlin",
+            "Android",
+            "Firebase",
+            "Firestore",
+            "Face Authentication",
+            "XML"
+        ],
+        "links": {
+            "github": "https://github.com/AyushSingh2901/FairCast",
+            "demo": null
+        }
+    },
+    {
+        "id": "language-translator",
+        "title": "Language Translator Chatbot",
+        "status": "completed",
+        "description": "Developed an AI-powered multilingual chatbot leveraging Gemini API for real-time translation across 100+ languages. Implemented responsive frontend with HTML, CSS, JavaScript and Flask backend, reducing latency by ~20% through optimized request handling.",
+        "purpose": "Built an intelligent translation chatbot demonstrating seamless integration of AI APIs with full-stack development, providing real-time multilingual communication capabilities for global users.",
+        "learningOutcome": "Advanced proficiency in Gemini API integration, full-stack development with Flask and modern frontend frameworks, real-time API communication optimization, and UI/UX design for multilingual platforms.",
+        "tags": [
+            "Gemini API",
+            "Flask",
+            "Python",
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "REST APIs",
+            "AI/ML"
+        ],
+        "links": {
+            "github": "https://github.com/AyushSingh2901/LanguageTranslator",
+            "demo": null
+        }
+    }
+]
